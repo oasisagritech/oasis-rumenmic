@@ -1,0 +1,20 @@
+# RumenMic
+
+An offline acoustic observation lab for cattle, Egyptian buffalo, goats, camels, horses and sheep. Open index.html in a recent desktop browser with lab.js alongside it. [Live explorer](https://oasisagritech.org/products/rumenmic/).
+
+## First bench session
+
+1. Play the eight-second synthetic example. Switch channels and compare the pulse frequency in each spectrogram. Mark an observation, switch to Horses, and confirm that chewing cud disappears from the choices. Export the CSV.
+2. On the Pi 5 or Jetson Orin Nano Super, copy this directory and open the same page in Chromium. No installation or cloud account is required for replay. Physical-board verification is pending.
+3. Record stereo WAV on a reference recorder and save the camera feed locally. Use unique filenames. Make a marker visible and audible at both ends. Bring short matched excerpts into the explorer (audio up to 64 MiB). Enter the video timestamp of the audio start. Check the end marker for drift and re-align shorter excerpts if needed.
+4. Enter measured temperature and relative humidity at each observation, then export. These fields currently use manual input. The log stays in browser memory until exported. Keep the original files and CSV together.
+5. For the planned one-hour bench run, log dropouts, recoveries, start/end offsets and available disk space on each platform. Record continuously on external equipment and review excerpts. The explorer does not yet automate acquisition.
+
+## Farm pilot
+
+Use an adjustable mount outside animal reach. Observe feeding and resting periods. Keep an animal ID only when identification is clear. Mark uncertain and overlapping sources. Record fan and machinery conditions. Have one reviewer label visible behaviour and another independently label audio before comparing timestamps. Report results separately per species and behaviour on held-out animals or sessions, alongside unscorable time. Breathing counts can be obtained from visible-breath timestamps during continuously observed intervals. Record exposure and visibility separately. Field validation and automatic detection are pending.
+
+## Hardware budget
+
+Power and a recordable camera feed are assumed. CAD planning targets before tax and shipping are $1,000 for the Pi setup and $2,000 for both hosts sharing instruments. See BOM.csv for sourcing. The paired I²S prototype requires board-specific wiring and audio-driver verification. Start with card-recorded stereo WAV for a reference independent of host drivers.
+

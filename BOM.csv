@@ -1,0 +1,9 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+Pi,HOST,Raspberry Pi 5 kit,8 GB with power supply and case,1,,,https://www.pishop.ca/product/raspberry-pi-5-budget-kit-8gb/
+Jetson,HOST,NVIDIA Jetson Orin Nano Super,Developer kit,1,,,https://www.canadacomputers.com/en/barebones-mini-pcs/267615/nvidia-jetson-orin-nano-super-developer-kit-945-13766-0000-000.html
+Shared,AUDIO,Zoom H1essential,Stereo WAV reference and memory card,1,,,https://www.long-mcquade.com/368219/Pro-Audio-Recording/Multi-track-Recorders/Zoom/H1essential-2-Track-Portable-Audio-Recorder.htm
+Shared,ENV,Temperature and humidity probe,Shielded ambient probe for independent manual readings,1,,,Canadian instrumentation supplier
+Shared,STORAGE,USB SSD,Size to camera bitrate and trial duration,1,,,Canadian computer supplier
+Shared,MOUNT,Adjustable rail clamp,Protected microphone mount and windscreen sized onsite,1,,,Canadian photographic supplier
+Shared,CAM,Existing recordable camera,Jaw and flank view,1,,,Provided by site
+Experimental,MIC,Matched I2S microphones,Left and right channels on a common clock,2,,,Canadian electronics supplier

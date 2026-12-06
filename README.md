@@ -16,5 +16,5 @@ Use an adjustable mount outside animal reach. Observe feeding and resting period
 
 ## Hardware budget
 
-Power and a recordable camera feed are assumed. CAD planning targets before tax and shipping are $1,000 for the Pi setup and $2,000 for both hosts sharing instruments. See BOM.csv for sourcing. The paired I²S prototype requires board-specific wiring and audio-driver verification. Start with card-recorded stereo WAV for a reference independent of host drivers.
+Power and a recordable camera feed are assumed. Planning targets before tax and shipping are about US$720 for the Pi setup and US$1,440 for both hosts sharing instruments (converted from Canadian dollars at 0.72). See BOM.csv for sourcing. The paired I²S prototype requires board-specific wiring and audio-driver verification. Start with card-recorded stereo WAV for a reference independent of host drivers.
 

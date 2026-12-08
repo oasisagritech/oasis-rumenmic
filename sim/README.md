@@ -11,24 +11,23 @@ would see on the spectrogram.
 
 1. **The demo works as the README says.** At the first pulse, channel 1 is brightest at about
    600 Hz and channel 2 at about 1,000 Hz, so the two channels can be told apart.
-2. **Short sounds disappear from long clips.** The spectrogram has 840 columns across the whole
-   clip, and each column is drawn from just 512 samples (11 ms at 48 kHz). Everything between two
-   columns is not drawn. Twenty 50 ms clicks (the length of a chew or the start of a cough) were
-   placed at random in quiet 48 kHz clips:
+2. **Short sounds disappeared from long clips (fixed).** The spectrogram has 840 columns across
+   the whole clip, and each column was drawn from just 512 samples (11 ms at 48 kHz) at its start.
+   Everything between two columns was not drawn. Twenty 50 ms clicks (the length of a chew or the
+   start of a cough) were placed at random in quiet 48 kHz clips:
 
-   | Clip length | Clicks visible | Gap between columns |
-   | --- | --- | --- |
-   | 5 s | 100% | 6 ms |
-   | 10 s | 100% | 12 ms |
-   | 30 s | 100% | 36 ms |
-   | 60 s | 40% | 72 ms |
-   | 3 min | 15% | 215 ms |
+   | Clip length | Gap between columns | Clicks visible before | Clicks visible now |
+   | --- | --- | --- | --- |
+   | 5 s | 6 ms | 100% | 100% |
+   | 10 s | 12 ms | 100% | 100% |
+   | 30 s | 36 ms | 100% | 100% |
+   | 60 s | 72 ms | 40% | 100% |
+   | 3 min | 215 ms | 15% | 100% |
 
-   You still hear every click; it is only the picture that misses them. **Keep excerpts to 30 s
-   or less** when you look for short sounds on the spectrogram. The README already asks for short
-   matched excerpts; this gives the number. A code change could draw each column from the loudest
-   slice in its span instead of the first; it is not made here, because the explorer is also the
-   kit on the website.
+   **Fixed:** each column now covers its own stretch of the clip and is drawn from the 512 samples
+   around the loudest moment in it, so a short sound always reaches the picture. In a long clip a
+   column still shows one moment, so two different sounds in the same column (215 ms at 3 min)
+   show as one; keep excerpts short when you compare sounds that close together.
 
 ## Assumptions
 

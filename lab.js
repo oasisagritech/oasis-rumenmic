@@ -56,8 +56,14 @@ function draw(){
   const cv=$("plot"), ctx=cv.getContext("2d"), width=cv.width,height=cv.height;
   const pixels=ctx.createImageData(width,height), data=buffer.getChannelData($("channel").selectedIndex);
   const n=512, top=Math.min(6000,buffer.sampleRate/2);
+  // Each column covers its own stretch of the clip and is drawn from the loudest moment in it, so a
+  // short sound (a 50 ms chew or cough onset) shows even when a long clip spans many samples per column.
+  const span=data.length/width;
   for(let x=0;x<width;x++){
-    const bins=spectrum(data,Math.floor(x/(width-1)*Math.max(0,data.length-n)),n);
+    const s0=Math.floor(x*span), s1=Math.min(data.length,Math.max(s0+1,Math.floor((x+1)*span)));
+    let peak=s0;
+    for(let i=s0;i<s1;i++) if(Math.abs(data[i])>Math.abs(data[peak])) peak=i;
+    const bins=spectrum(data,Math.min(Math.max(0,data.length-n),Math.max(0,peak-n/2)),n);
     for(let y=0;y<height;y++){
       const bin=Math.min(bins.length-1,Math.round(top*(1-y/(height-1))*n/buffer.sampleRate));
       const v=Math.min(1,Math.max(0,(bins[bin]+75)/75)),i=4*(x+y*width);

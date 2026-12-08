@@ -5,7 +5,7 @@
 
    1. The built-in demo: does each channel show its own pulse frequency (600 and 1000 Hz)?
    2. Short sounds in long clips: the spectrogram draws 840 columns across the whole clip, each from
-      512 samples. Clicks of 50 ms (a chew, a cough onset) are placed at random in clips of
+      512 samples around the loudest moment in that column's stretch of the clip. Clicks of 50 ms (a chew, a cough onset) are placed at random in clips of
       different lengths, at the 48 kHz the I2S microphones record. How many show up?
 
      node sim/explorer_check.cjs        # a few seconds; writes sim/results/explorer_check.json
@@ -120,11 +120,12 @@ async function shortSoundsVisible(lab, seconds, { rate = 48000, clicks = 20, see
   const quiet = [...b].sort((p, q) => p - q)[Math.floor(b.length / 2)];
   let seen = 0;
   for (const t of times) {
+    // the columns whose stretch of the clip overlaps the click (lab.js: column x covers
+    // samples x*n/width to (x+1)*n/width)
     let lit = false;
-    for (let col = 0; col < b.length; col++) {
-      const start = Math.floor(col / (b.length - 1) * Math.max(0, n - 512)) / rate;
-      if (start + 512 / rate > t && start < t + 0.05 && b[col] > quiet + 40) lit = true;
-    }
+    const span = n / b.length;
+    for (let col = Math.floor(t * rate / span); col <= Math.min(b.length - 1, Math.floor((t + 0.05) * rate / span)); col++)
+      if (b[col] > quiet + 40) lit = true;
     if (lit) seen++;
   }
   return { seconds, clicks, seen, visiblePct: Math.round(100 * seen / clicks),
@@ -146,7 +147,7 @@ async function main() {
     const s = await shortSoundsVisible(lab, seconds);
     report.shortSounds.push(s);
     console.log(`  ${String(seconds).padStart(3)} s clip at 48 kHz: ${s.visiblePct}% of 50 ms clicks visible ` +
-      `(a column every ${s.msBetweenColumns} ms, each from ${s.msPerColumn} ms of sound)`);
+      `(a column every ${s.msBetweenColumns} ms, each from the loudest ${s.msPerColumn} ms in it)`);
   }
   const file = path.join(__dirname, 'results', 'explorer_check.json');
   fs.mkdirSync(path.dirname(file), { recursive: true });

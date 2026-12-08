@@ -33,16 +33,16 @@
     {
       "seconds": 60,
       "clicks": 20,
-      "seen": 8,
-      "visiblePct": 40,
+      "seen": 20,
+      "visiblePct": 100,
       "msBetweenColumns": 72,
       "msPerColumn": 11
     },
     {
       "seconds": 180,
       "clicks": 20,
-      "seen": 3,
-      "visiblePct": 15,
+      "seen": 20,
+      "visiblePct": 100,
       "msBetweenColumns": 215,
       "msPerColumn": 11
     }

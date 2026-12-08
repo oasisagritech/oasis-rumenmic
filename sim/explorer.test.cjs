@@ -17,7 +17,7 @@ test('every short click shows in a 10 s excerpt', async () => {
   assert.equal((await sim.shortSoundsVisible(lab, 10)).visiblePct, 100);
 });
 
-test('most short clicks vanish from the picture of a 3 minute clip', async () => {
+test('every short click shows in a 3 minute clip too (each column drawn from its loudest moment)', async () => {
   const lab = await sim.openLab();
-  assert.ok((await sim.shortSoundsVisible(lab, 180)).visiblePct < 40);
+  assert.equal((await sim.shortSoundsVisible(lab, 180)).visiblePct, 100);
 });

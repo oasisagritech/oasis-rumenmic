@@ -1,0 +1,50 @@
+{
+  "note": "Unchanged lab.js in a stand-in page.",
+  "demo": {
+    "channel 1 peak Hz at the first pulse": 604,
+    "channel 2 peak Hz at the first pulse": 1019,
+    "drawn": true
+  },
+  "shortSounds": [
+    {
+      "seconds": 5,
+      "clicks": 20,
+      "seen": 20,
+      "visiblePct": 100,
+      "msBetweenColumns": 6,
+      "msPerColumn": 11
+    },
+    {
+      "seconds": 10,
+      "clicks": 20,
+      "seen": 20,
+      "visiblePct": 100,
+      "msBetweenColumns": 12,
+      "msPerColumn": 11
+    },
+    {
+      "seconds": 30,
+      "clicks": 20,
+      "seen": 20,
+      "visiblePct": 100,
+      "msBetweenColumns": 36,
+      "msPerColumn": 11
+    },
+    {
+      "seconds": 60,
+      "clicks": 20,
+      "seen": 8,
+      "visiblePct": 40,
+      "msBetweenColumns": 72,
+      "msPerColumn": 11
+    },
+    {
+      "seconds": 180,
+      "clicks": 20,
+      "seen": 3,
+      "visiblePct": 15,
+      "msBetweenColumns": 215,
+      "msPerColumn": 11
+    }
+  ]
+}

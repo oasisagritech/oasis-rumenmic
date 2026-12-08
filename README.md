@@ -10,6 +10,8 @@ An offline acoustic observation lab for cattle, Egyptian buffalo, goats, camels,
 4. Enter measured temperature and relative humidity at each observation, then export. These fields currently use manual input. The log stays in browser memory until exported. Keep the original files and CSV together.
 5. For the planned one-hour bench run, log dropouts, recoveries, start/end offsets and available disk space on each platform. Record continuously on external equipment and review excerpts. The explorer does not yet automate acquisition.
 
+A [virtual bench](sim/README.md) runs this explorer in Node: keep excerpts to 30 s or less when you look for short sounds, because longer clips leave gaps between the spectrogram's columns.
+
 ## Farm pilot
 
 Use an adjustable mount outside animal reach. Observe feeding and resting periods. Keep an animal ID only when identification is clear. Mark uncertain and overlapping sources. Record fan and machinery conditions. Have one reviewer label visible behaviour and another independently label audio before comparing timestamps. Report results separately per species and behaviour on held-out animals or sessions, alongside unscorable time. Breathing counts can be obtained from visible-breath timestamps during continuously observed intervals. Record exposure and visibility separately. Field validation and automatic detection are pending.

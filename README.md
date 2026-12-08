@@ -18,3 +18,8 @@ Use an adjustable mount outside animal reach. Observe feeding and resting period
 
 Power and a recordable camera feed are assumed. Planning targets before tax and shipping are about US$720 for the Pi setup and US$1,440 for both hosts sharing instruments. See BOM.csv for sourcing. The paired I²S prototype requires board-specific wiring and audio-driver verification. Start with card-recorded stereo WAV for a reference independent of host drivers.
 
+## License
+
+- Software: MIT, see [LICENSE](LICENSE).
+- Hardware design (the parts list, [BOM.csv](BOM.csv)): CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0), see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+- Documentation (this README and the other written guides, protocols and data sheets): Creative Commons Attribution 4.0 (CC BY 4.0), see [LICENSE-DOCS.txt](LICENSE-DOCS.txt).

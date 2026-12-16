@@ -4,7 +4,7 @@ message: If you use this work, please cite it as below.
 type: software
 title: 'RumenMic: offline livestock acoustic observation lab'
 abstract: An offline acoustic observation lab for livestock chewing and rumination sounds on Raspberry
-  Pi or NVIDIA Jetson. It is a research prototype; its detections have not yet been compared with observed
+  Pi. It is a research prototype; its detections have not yet been compared with observed
   behaviour.
 authors:
 - given-names: Hicham

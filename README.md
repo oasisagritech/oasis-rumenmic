@@ -5,10 +5,10 @@ An offline acoustic observation lab for cattle, Egyptian buffalo, goats, camels,
 ## First bench session
 
 1. Play the eight-second synthetic example. Switch channels and compare the pulse frequency in each spectrogram. Mark an observation, switch to Horses, and confirm that chewing cud disappears from the choices. Export the CSV.
-2. On the Pi 5 or Jetson Orin Nano Super, copy this directory and open the same page in Chromium. No installation or cloud account is required for replay. Physical-board verification is pending.
+2. On the Pi 5, copy this directory and open the same page in Chromium. No installation or cloud account is required for replay. Physical-board verification is pending.
 3. Record stereo WAV on a reference recorder and save the camera feed locally. Use unique filenames. Make a marker visible and audible at both ends. Bring short matched excerpts into the explorer (audio up to 64 MiB). Enter the video timestamp of the audio start. Check the end marker for drift and re-align shorter excerpts if needed.
 4. Enter measured temperature and relative humidity at each observation, then export. These fields currently use manual input. The log stays in browser memory until exported. Keep the original files and CSV together.
-5. For the planned one-hour bench run, log dropouts, recoveries, start/end offsets and available disk space on each platform. Record continuously on external equipment and review excerpts. The explorer does not yet automate acquisition.
+5. For the planned one-hour bench run, log dropouts, recoveries, start/end offsets and available disk space on the Pi. Record continuously on external equipment and review excerpts. The explorer does not yet automate acquisition.
 
 ## Farm pilot
 
@@ -16,7 +16,7 @@ Use an adjustable mount outside animal reach. Observe feeding and resting period
 
 ## Hardware budget
 
-Power and a recordable camera feed are assumed. Planning targets before tax and shipping are about US$720 for the Pi setup and US$1,440 for both hosts sharing instruments. See BOM.csv for sourcing. The paired I²S prototype requires board-specific wiring and audio-driver verification. Start with card-recorded stereo WAV for a reference independent of host drivers.
+Power and a recordable camera feed are assumed. Planning targets before tax and shipping are about US$720 for the Pi setup. See BOM.csv for sourcing. The paired I²S prototype requires board-specific wiring and audio-driver verification. Start with card-recorded stereo WAV for a reference independent of host drivers.
 
 ## License
 

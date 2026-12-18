@@ -1,0 +1,277 @@
+{
+ "scad": "rumenmic.scad",
+ "parts": [
+  {
+   "name": "shell-left",
+   "define": {
+    "part": "shell-left"
+   },
+   "stl": "stl/shell-left.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      17,
+      13,
+      1.5
+     ],
+     "z",
+     4
+    ]
+   ],
+   "open": [
+    [
+     17,
+     13,
+     8
+    ],
+    [
+     7,
+     5,
+     10
+    ],
+    [
+     27,
+     21,
+     10
+    ],
+    [
+     -4,
+     13,
+     1.5
+    ],
+    [
+     38,
+     13,
+     1.5
+    ],
+    [
+     33,
+     13,
+     9
+    ],
+    [
+     29,
+     13,
+     9
+    ]
+   ],
+   "solid": [
+    [
+     7,
+     13,
+     1.5
+    ],
+    [
+     3,
+     13,
+     6
+    ],
+    [
+     31,
+     6,
+     10
+    ],
+    [
+     17,
+     2,
+     6
+    ],
+    [
+     17,
+     24,
+     9
+    ],
+    [
+     -7.5,
+     13,
+     1.5
+    ],
+    [
+     41.5,
+     13,
+     1.5
+    ],
+    [
+     -4,
+     4,
+     1.5
+    ],
+    [
+     38,
+     22,
+     1.5
+    ]
+   ],
+   "min_saving": 0.0,
+   "why": "small skin-side housing: the 3 mm floor sets the microphone position and the board pocket is fixed, so only corners and edges can change; never heavier"
+  },
+  {
+   "name": "shell-right",
+   "define": {
+    "part": "shell-right"
+   },
+   "stl": "stl/shell-right.stl",
+   "print_axis": "z",
+   "holes": [
+    [
+     [
+      17,
+      13,
+      1.5
+     ],
+     "z",
+     4
+    ]
+   ],
+   "open": [
+    [
+     17,
+     13,
+     8
+    ],
+    [
+     7,
+     5,
+     10
+    ],
+    [
+     27,
+     21,
+     10
+    ],
+    [
+     -4,
+     13,
+     1.5
+    ],
+    [
+     38,
+     13,
+     1.5
+    ],
+    [
+     33,
+     13,
+     9
+    ],
+    [
+     29,
+     13,
+     9
+    ]
+   ],
+   "solid": [
+    [
+     7,
+     13,
+     1.5
+    ],
+    [
+     3,
+     13,
+     6
+    ],
+    [
+     31,
+     6,
+     10
+    ],
+    [
+     17,
+     2,
+     6
+    ],
+    [
+     17,
+     24,
+     9
+    ],
+    [
+     -7.5,
+     13,
+     1.5
+    ],
+    [
+     41.5,
+     13,
+     1.5
+    ],
+    [
+     -4,
+     4,
+     1.5
+    ],
+    [
+     38,
+     22,
+     1.5
+    ]
+   ],
+   "min_saving": 0.0,
+   "why": "small skin-side housing: the 3 mm floor sets the microphone position and the board pocket is fixed, so only corners and edges can change; never heavier"
+  },
+  {
+   "name": "lid-left",
+   "define": {
+    "part": "lid-left"
+   },
+   "stl": "stl/lid-left.stl",
+   "print_axis": "z",
+   "solid": [
+    [
+     17,
+     13,
+     0.8
+    ],
+    [
+     7.5,
+     13,
+     2.5
+    ],
+    [
+     17,
+     5.5,
+     2.5
+    ],
+    [
+     4,
+     4,
+     0.8
+    ]
+   ],
+   "open": []
+  },
+  {
+   "name": "lid-right",
+   "define": {
+    "part": "lid-right"
+   },
+   "stl": "stl/lid-right.stl",
+   "print_axis": "z",
+   "solid": [
+    [
+     17,
+     13,
+     0.8
+    ],
+    [
+     7.5,
+     13,
+     2.5
+    ],
+    [
+     17,
+     5.5,
+     2.5
+    ],
+    [
+     4,
+     4,
+     0.8
+    ]
+   ],
+   "open": []
+  }
+ ]
+}

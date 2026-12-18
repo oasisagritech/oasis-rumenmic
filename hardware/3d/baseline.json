@@ -1,0 +1,42 @@
+{
+  "shell-left": {
+    "volume": 7106.1,
+    "bed_area": 1070.4,
+    "overhang": 0.0,
+    "size": [
+      52.0,
+      26.0,
+      12.0
+    ]
+  },
+  "shell-right": {
+    "volume": 7106.1,
+    "bed_area": 1070.4,
+    "overhang": 0.0,
+    "size": [
+      52.0,
+      26.0,
+      12.0
+    ]
+  },
+  "lid-left": {
+    "volume": 2071.9,
+    "bed_area": 852.8,
+    "overhang": 0.0,
+    "size": [
+      34.0,
+      26.0,
+      3.5
+    ]
+  },
+  "lid-right": {
+    "volume": 2071.9,
+    "bed_area": 852.8,
+    "overhang": 0.0,
+    "size": [
+      34.0,
+      26.0,
+      3.5
+    ]
+  }
+}

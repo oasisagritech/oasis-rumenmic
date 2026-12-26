@@ -24,6 +24,12 @@ Power and a recordable camera feed are assumed. Planning targets before tax and 
 
 OpenSCAD source and STL files are in [`hardware/3d/`](hardware/3d/). [Turn them in 3D](https://oasisagritech.org/designs/rumenmic/). CAD only: not yet sliced, printed or fit-checked.
 
+## Cite
+
+Haddad H. (2026). RumenMic v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847317
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).

@@ -104,6 +104,7 @@ function sync(){
 }
 for(const e of ["play","pause","seeked","timeupdate","ended"])audio.addEventListener(e,sync);
 video.onloadedmetadata=sync; $("offset").oninput=sync;
+video.onerror=()=>{if(video.getAttribute("src"))$("status").textContent="This video could not be played. Try an MP4 (H.264) file.";};
 $("camera").onchange=e=>{
   const f=e.target.files[0];if(!f)return;
   if(videoURL)URL.revokeObjectURL(videoURL);

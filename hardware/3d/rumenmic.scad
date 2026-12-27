@@ -24,11 +24,11 @@ module mic_lid() {
   translate([6.3, 4.3, 1.5]) difference() { cube([21.4, 17.4, 2]); translate([2.4, 2.4, -1]) cube([16.6, 12.6, 4]); }
 }
 
-if (part == "shell-left") mic_shell();
-if (part == "shell-right") mic_shell();
-if (part == "lid-left") mic_lid();
-if (part == "lid-right") mic_lid();
-if (part == "all") {
+mat_scale() if (part == "shell-left") mic_shell();
+mat_scale() if (part == "shell-right") mic_shell();
+mat_scale() if (part == "lid-left") mic_lid();
+mat_scale() if (part == "lid-right") mic_lid();
+mat_scale() if (part == "all") {
   translate([10, 0, 0]) mic_shell();
   translate([70, 0, 0]) mic_shell();
   translate([10, 40, 0]) mic_lid();

@@ -1,5 +1,7 @@
 # RumenMic
 
+**Prototype (TRL 2)**. This is the stage shown on [oasisagritech.org](https://oasisagritech.org/products/rumenmic/).
+
 An offline acoustic observation lab for cattle, Egyptian buffalo, goats, camels, horses and sheep. Open index.html in a recent desktop browser with lab.js alongside it. [Live explorer](https://oasisagritech.org/products/rumenmic/).
 
 ## First bench session
@@ -26,7 +28,7 @@ OpenSCAD source and STL files are in [`hardware/3d/`](hardware/3d/). [Turn them 
 
 ## Cite
 
-Haddad H. (2026). RumenMic v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847317
+Haddad H. (2026). RumenMic v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847317
 
 This DOI always resolves to the latest archived version.
 
